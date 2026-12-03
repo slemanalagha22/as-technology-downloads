@@ -33,7 +33,7 @@ PRTG يبقى على سيرفره الحالي؛ الحزمة لا تشمل تر
 
 ## التحميل والدليل
 
-- [تحميل الإصدار 1.1.0 وملف SHA256](https://github.com/slemanalagha22/as-technology-downloads/releases/tag/v1.1.0)
+- [تحميل الإصدار 1.1.1 وملف SHA256](https://github.com/slemanalagha22/as-technology-downloads/releases/tag/v1.1.1)
 - دليل التثبيت داخل الحزمة: `platform/QUICKSTART-AR.txt`.
 - محضر التسليم: `platform/CUSTOMER-HANDOVER.txt`.
 - شروط النسخة: `platform/CUSTOMER-LICENSE.txt`.

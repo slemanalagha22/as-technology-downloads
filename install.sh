@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 # AS technology installer. Fixed release + embedded SHA256; never executes a downloaded error page.
-version='1.1.0'
-expected='2ac6b5f9c7bf028e3e35424f67f8fdd29dcb63fcb7a8402c529576d159f409eb'
+version='1.1.1'
+expected='ff4c3a6c0c6ec10be9ebaf9a97310bf370234e587a5b79caee66604e27b9b426'
 asset="AS-technology-${version}-customer.zip"
 url="https://github.com/slemanalagha22/as-technology-downloads/releases/download/v${version}/${asset}"
 target=/opt/as-technology
